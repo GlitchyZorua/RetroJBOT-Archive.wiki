@@ -1,0 +1,1 @@
+RetroJBOT is a bot created by Jacobw, was fully released on 2018, but had no commands.
